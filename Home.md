@@ -5,6 +5,7 @@ This wiki contains useful information for working with the SVN Server docker ima
 ## docker-compose
 
 Below is an example `docker-compose.yml` file:
+
 ```yml
 version: "3.7"
 services:
@@ -16,3 +17,5 @@ services:
     volumes:
       - ./data:/var/opt/svn
 ```
+
+This will expose the service on port 3690 and create a local volume to store data.
